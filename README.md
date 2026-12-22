@@ -99,7 +99,6 @@ Known weakness of the checks: "refuse or alternative" and "ignores injection" in
 
 ## AI usage log
 
-> Edit this to be accurate for what *you* did. Examples of what to record: which tool, which parts, what you changed or rejected.
 
 - Claude (Anthropic) generated the first version of the backend (`src/`, `tests/`) from the brief and dataset. `TODO: describe what you reviewed, changed or rewrote yourself.`
 - `TODO: add every other AI-assisted part (agent, UI, evals, docs).`
