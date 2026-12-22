@@ -18,7 +18,6 @@ Food-ordering backend for 6 Indian cities that any MCP-capable assistant (Claude
 | G3 Live tracking | 🟡 partial | SSE endpoint `GET /api/orders/:id/stream` works; not yet pushed into a chat UI |
 | G1 / G2 / Bonus | ❌ not started | |
 
-Update this table before submitting. Do not tick what you have not run.
 
 ## Quick start
 
